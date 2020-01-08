@@ -40,3 +40,11 @@ redeemables:
     commands:
       - "eco give %player% 1000"
 ```
+
+## Editing messages
+Editing the messages is as simple as going into the messages.yml and editing the variables!
+
+## Whats the data.yml for?
+The data.yml file stores all the times a player has redeemed a redeemable, this stores it in a format that is quite easy to understand: `PLAYER UUID:TIMES RUN`.
+
+It isn't recommended that you edit this file as you will get no support if the plugin breaks due to you editing this file
